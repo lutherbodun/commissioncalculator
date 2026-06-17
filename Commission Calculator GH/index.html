@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commission Calculator</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+</head>
+<body>
+
+<header>
+    <div class="telus-logo">C</div>
+    <div>
+        <h1>Commission Calculator</h1>
+        <p>
+            Sales Performance Tracker — Sales Rep Dashboard |
+            <span class="storage-badge">💾 Saved to Browser</span>
+        </p>
+    </div>
+</header>
+
+<div class="container">
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="rep-info">
+            <span style="font-weight:600;color:#555;">Rep:</span>
+            <input
+                type="text"
+                id="repName"
+                placeholder="Your name..."
+                style="width:160px;"
+                oninput="saveRepName()"
+            >
+
+            <span style="font-weight:600;color:#555;">Period:</span>
+            <input type="month" id="periodMonth">
+        </div>
+
+        <div class="actions-row">
+            <button class="btn btn-success" onclick="saveEntry()">💾 Save Entry</button>
+            <button class="btn btn-outline" onclick="resetForm()">🔄 Reset</button>
+            <button class="btn btn-primary" onclick="exportCSV()">📥 Export CSV</button>
+        </div>
+    </div>
+
+    <!-- ALL OF YOUR EXISTING BODY CONTENT GOES HERE -->
+
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
